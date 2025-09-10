@@ -1,0 +1,37 @@
+body {
+  background-color: rgba(34, 172, 206, 0.945);
+  color: white;
+  border: solid green 5px;
+  margin-top: 5%;
+  margin-left: 2%;
+
+  padding-bottom: 10%;
+}
+a {
+  color: green;
+}
+img {
+  float: inline-end;
+  margin-right: 5%;
+}
+h1 {
+  margin-left: 30%;
+}
+section li {
+  margin-left: 45%;
+}
+h2 {
+  margin-left: 5%;
+}
+p {
+  margin-left: 5%;
+  margin-right: 5%;
+}
+div span {
+  display: inline-block;
+  margin: 0% 0% 0%;
+}
+
+div {
+  margin-left: 40%;
+}

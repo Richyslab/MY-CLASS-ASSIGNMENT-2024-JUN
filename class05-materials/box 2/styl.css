@@ -1,0 +1,25 @@
+header {
+  height: 100px;
+  width: 1000px;
+  border: 5px black solid;
+}
+header + section {
+  height: 150px;
+  width: 1000px;
+  border: 5px black solid;
+}
+section + section {
+  height: 200px;
+  width: 398px;
+  border: black solid;
+  float: left;
+}
+footer {
+  height: 100px;
+  width: 1000px;
+  border: 5px black solid;
+  clear: both;
+}
+section + section + section {
+  width: 600px;
+}

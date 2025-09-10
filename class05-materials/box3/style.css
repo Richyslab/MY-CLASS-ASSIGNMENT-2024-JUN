@@ -1,0 +1,30 @@
+header,
+footer {
+  height: 100px;
+  width: 1030px;
+  border: 5px black solid;
+  clear: both;
+}
+section {
+  float: left;
+}
+.sec1 , .sec4{
+  height: 500px;
+  width: 200px;
+  border: 5px black solid;
+}
+.sec2 {
+  height: 500px;
+  width: 450px;
+  border: 5px black solid;
+}
+.sec3 {
+  height: 500px;
+  width: 150px;
+  border: 5px black solid;
+}
+/*.sec4 {
+  height: 500px;
+  width: 200px;
+  border: 5px black solid;
+}/*

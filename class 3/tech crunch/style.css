@@ -1,0 +1,62 @@
+.header1 {
+  /*border: 2px red solid;*/
+  display: inline-block;
+  padding: 0%;
+  margin: 0%;
+}
+.header1 nav,
+.header1 ul,
+.header1 li,
+.header1 a {
+  text-decoration: none;
+  list-style: none;
+  color: black;
+  padding: 0% 3px;
+  margin: 0%;
+  width: 20%;
+}
+.header1 ul li {
+  padding: 10px 0px;
+}
+
+.firstsec,
+.firstsec > img {
+  height: 100%;
+  width: 50%;
+}
+.firstsec img {
+  height: 300px;
+  width: 98%;
+}
+.firstsec h6 {
+  margin: 5px 0px 4px 0px;
+}
+
+.secondsec {
+  width: 30%;
+  height: 100px;
+  font-size: smaller;
+}
+.secondsec li,
+.secondsec li a {
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  display: flex;
+}
+.secondsec ul {
+  padding: 0px 7px;
+  margin: 0px;
+}
+.secondsec h2 {
+  padding: 0px;
+  margin: 10px;
+}
+.secondsec h2 > a {
+  color: black;
+}
+.secondsec span {
+  padding-left: 10px;
+}
